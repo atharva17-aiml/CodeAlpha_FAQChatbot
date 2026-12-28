@@ -1,0 +1,260 @@
+[
+  {
+    "id": 1,
+    "category": "Internship",
+    "questions": [
+      "What is CodeAlpha?",
+      "Tell me about CodeAlpha internship",
+      "What is this internship about?"
+    ],
+    "answer": "CodeAlpha offers an Artificial Intelligence internship that provides practical experience in AI model development, machine learning workflows, and real-time data processing."
+  },
+  {
+    "id": 2,
+    "category": "Eligibility",
+    "questions": [
+      "Who can apply for this internship?",
+      "What are the eligibility criteria?",
+      "Can students apply?"
+    ],
+    "answer": "Students interested in Artificial Intelligence and related technologies can participate. Refer to your internship offer letter for your specific eligibility conditions."
+  },
+  {
+    "id": 3,
+    "category": "Tasks",
+    "questions": [
+      "How many tasks should I complete?",
+      "How many projects are required?",
+      "Is completing one task enough?"
+    ],
+    "answer": "You must complete 2 or 3 out of the 4 assigned AI tasks. Completing only one task is considered incomplete, and you will not be eligible for the completion certificate."
+  },
+  {
+    "id": 4,
+    "category": "Tasks",
+    "questions": [
+      "What are the available AI tasks?",
+      "List all internship projects",
+      "What projects can I choose?"
+    ],
+    "answer": "The four available tasks are: 1. Language Translation Tool, 2. Chatbot for FAQs, 3. Music Generation with AI, and 4. Object Detection and Tracking."
+  },
+  {
+    "id": 5,
+    "category": "Task 1",
+    "questions": [
+      "What is the language translation task?",
+      "How do I build a translation tool?",
+      "Explain task one"
+    ],
+    "answer": "Task 1 requires building a language translation tool where users enter text, select source and target languages, and receive translated text using an API such as Google Translate or Microsoft Translator."
+  },
+  {
+    "id": 6,
+    "category": "Task 2",
+    "questions": [
+      "What is the FAQ chatbot task?",
+      "How do I build the chatbot?",
+      "Explain task two"
+    ],
+    "answer": "Task 2 requires creating an FAQ chatbot. Collect questions and answers, preprocess text using NLTK or SpaCy, and match user questions with relevant FAQs using cosine similarity or intent matching."
+  },
+  {
+    "id": 7,
+    "category": "Task 3",
+    "questions": [
+      "What is AI music generation?",
+      "How does the music generation task work?",
+      "Explain task three"
+    ],
+    "answer": "Task 3 involves collecting MIDI music data, preprocessing note sequences using music21, training an RNN such as LSTM or a GAN, and generating new music sequences that can be saved as MIDI."
+  },
+  {
+    "id": 8,
+    "category": "Task 4",
+    "questions": [
+      "What is object detection and tracking?",
+      "How do I build an object detection project?",
+      "Explain task four"
+    ],
+    "answer": "Task 4 requires real-time object detection using OpenCV and a pretrained model such as YOLO or Faster R-CNN. Detect objects in video frames, draw bounding boxes, and implement tracking using SORT or Deep SORT."
+  },
+  {
+    "id": 9,
+    "category": "GitHub",
+    "questions": [
+      "Where should I upload my source code?",
+      "How do I submit my code on GitHub?",
+      "Is GitHub mandatory?"
+    ],
+    "answer": "Upload your complete project source code to GitHub. Each repository must follow the naming convention CodeAlpha_ProjectName."
+  },
+  {
+    "id": 10,
+    "category": "GitHub",
+    "questions": [
+      "What should my GitHub repository be named?",
+      "What is the repository naming format?",
+      "Give me a GitHub repository name example"
+    ],
+    "answer": "Use the naming format CodeAlpha_ProjectName. For example, CodeAlpha_FAQChatbot or CodeAlpha_ObjectDetection."
+  },
+  {
+    "id": 11,
+    "category": "LinkedIn",
+    "questions": [
+      "Should I post about my internship on LinkedIn?",
+      "How do I share my internship status?",
+      "Should I tag CodeAlpha?"
+    ],
+    "answer": "Yes. Share your internship status on LinkedIn and tag @CodeAlpha as instructed in the internship guidelines."
+  },
+  {
+    "id": 12,
+    "category": "LinkedIn",
+    "questions": [
+      "Do I need to upload a project video?",
+      "Should I make a video demonstration?",
+      "What should I post after completing a project?"
+    ],
+    "answer": "Post a video explaining your completed project on LinkedIn and include the corresponding GitHub repository link."
+  },
+  {
+    "id": 13,
+    "category": "Submission",
+    "questions": [
+      "How do I submit completed tasks?",
+      "Where is the submission form?",
+      "How should I submit my project?"
+    ],
+    "answer": "Submit your completed tasks only through the submission form shared in your respective WhatsApp group. Follow the instructions provided in that form."
+  },
+  {
+    "id": 14,
+    "category": "Certificate",
+    "questions": [
+      "Will I receive an internship certificate?",
+      "How can I get the completion certificate?",
+      "What are the certificate requirements?"
+    ],
+    "answer": "You must complete 2 or 3 out of the 4 assigned tasks and follow the submission instructions to qualify for the internship completion certificate."
+  },
+  {
+    "id": 15,
+    "category": "Benefits",
+    "questions": [
+      "What are the internship benefits?",
+      "What perks does CodeAlpha provide?",
+      "What will I receive after joining?"
+    ],
+    "answer": "The listed internship perks include an offer letter, QR-verified completion certificate, unique ID certificate, performance-based letter of recommendation, job opportunities or placement support, and resume-building support."
+  },
+  {
+    "id": 16,
+    "category": "Recommendation",
+    "questions": [
+      "Will I get a letter of recommendation?",
+      "How can I get an LOR?",
+      "Is the recommendation letter guaranteed?"
+    ],
+    "answer": "A letter of recommendation is offered based on performance. It is not guaranteed to every participant."
+  },
+  {
+    "id": 17,
+    "category": "Placement",
+    "questions": [
+      "Does CodeAlpha provide placement?",
+      "Will I get a job after the internship?",
+      "Are job opportunities available?"
+    ],
+    "answer": "Job opportunities and placement support are listed as internship perks. However, this does not guarantee a job or placement."
+  },
+  {
+    "id": 18,
+    "category": "Duration",
+    "questions": [
+      "How long is the internship?",
+      "What is the internship duration?",
+      "When will the internship end?"
+    ],
+    "answer": "The exact internship duration is not specified in the provided task guidelines. Check your internship offer letter or contact CodeAlpha for the confirmed dates."
+  },
+  {
+    "id": 19,
+    "category": "Contact",
+    "questions": [
+      "How can I contact CodeAlpha?",
+      "What is the CodeAlpha email address?",
+      "Give me the CodeAlpha contact details"
+    ],
+    "answer": "You can contact CodeAlpha through its website www.codealpha.tech, WhatsApp at +91 9336576683, or email services@codealpha.tech and services.codealpha@gmail.com."
+  },
+  {
+    "id": 20,
+    "category": "Technical",
+    "questions": [
+      "Which technologies can I use for the projects?",
+      "What programming languages are recommended?",
+      "Which tools should I use?",
+      "Which language is best for AI development?",
+      "Should I use Python or Java?",
+      "Is Python better than Java for machine learning?",
+      "What programming language should I learn for AI?",
+      "Is Python suitable for machine learning?"
+    ],
+    "answer": "Python is highly recommended for AI and machine learning projects because it has a rich ecosystem of libraries and frameworks. Use NLTK and SpaCy for NLP, Scikit-learn for machine learning, OpenCV and YOLO for computer vision, Music21 for music processing, and TensorFlow or PyTorch for deep learning. Java is also useful for enterprise applications, but Python is generally preferred for AI/ML development."
+  },
+  {
+    "id": 21,
+    "category": "Technical",
+    "questions": [
+      "Which programming language should I use?",
+      "Can I build AI projects using Python?",
+      "Do I need Java for AI development?",
+      "Is Python beginner friendly for AI?"
+    ],
+    "answer": "Python is recommended for this internship because it is beginner-friendly and supports all four project areas. It provides libraries such as NLTK, OpenCV, Scikit-learn, TensorFlow, PyTorch, and Music21. Java is not required for these projects."
+  },
+  {
+    "id": 22,
+    "category": "Task 4",
+    "questions": [
+      "Which technology should I use for object detection?",
+      "What framework is recommended for computer vision?",
+      "Can I use YOLO for object tracking?"
+    ],
+    "answer": "Python with OpenCV and YOLO is recommended for object detection and tracking. OpenCV handles video processing, while YOLO detects objects in video frames. SORT or Deep SORT can be used for object tracking."
+  },
+  {
+    "id": 23,
+    "category": "Tasks",
+    "questions": [
+      "What happens if I cannot finish all the assigned projects?",
+      "What if I miss the deadline or cannot complete all 4 tasks?",
+      "Can I get a certificate with incomplete tasks?",
+      "What if I run out of time for my internship tasks?"
+    ],
+    "answer": "You do not need to finish all 4 tasks, as the guidelines specify completing 2 or 3 out of the 4 tasks. Submitting only 1 task is considered incomplete and disqualifies you from receiving a certificate. The task document does not specify an extension policy, so confirm directly with CodeAlpha via your WhatsApp group or contact channels if you cannot reach 2 tasks."
+  },
+  {
+    "id": 24,
+    "category": "Compliance",
+    "questions": [
+      "What if I do nothing—no GitHub repo, no LinkedIn post, just the form?",
+      "Can I skip GitHub and LinkedIn and only submit the form?",
+      "Is submitting only the form enough without GitHub or LinkedIn?",
+      "What happens if I do not post on LinkedIn or upload to GitHub?"
+    ],
+    "answer": "Uploading source code to GitHub (CodeAlpha_ProjectName), sharing your internship status on LinkedIn tagging @CodeAlpha, and posting a project video with the repo link are part of the listed instructions, and submissions are accepted only through the WhatsApp group form. The PDF does not explicitly state an automatic rejection rule for missing a social post, so treat form-only submission as a compliance risk and confirm directly with CodeAlpha."
+  },
+  {
+    "id": 25,
+    "category": "Task 3",
+    "questions": [
+      "Can I use Whisper or Hugging Face transformers for audio instead of MIDI?",
+      "Can I use WAV or MP3 instead of MIDI for music generation?",
+      "Do I have to use music21 and LSTM for Task 3?"
+    ],
+    "answer": "The Task 3 guidelines specify collecting MIDI music data, preprocessing note sequences with music21, training an RNN (like LSTM) or GAN, and converting generated sequences back to MIDI to play or save as audio. Alternative tools such as Hugging Face transformers or non-MIDI audio models are not listed in the PDF, so confirm with CodeAlpha before substituting them. (Note: Whisper is typically used for speech-to-text rather than music generation.)"
+  }
+]
